@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cipher-service"
+version = "0.1.0"
+description = "HTTP-сервис вскрытия классических шифров на FastAPI"
+requires-python = ">=3.10"
+authors = [{ name = "DReiK45" }]
+license = { text = "MIT" }
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "pydantic>=2.6",
+    "crypto-lab @ git+https://github.com/DReiK45/cipher-cracker.git",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

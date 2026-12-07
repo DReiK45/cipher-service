@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - cipher-data:/data
+    # environment:
+    #   CRYPTO_API_KEY: поменяйте-на-свой
+volumes:
+  cipher-data:
